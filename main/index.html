@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>E-Voting OSIS SMAN 1 Pontianak</title>
+  <meta name="description" content="Pemilihan Ketua dan Wakil Ketua OSIS SMAN 1 Pontianak periode 2026/2027.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/beranda.css">
+  <link rel="stylesheet" href="css/modals.css">
+</head>
+<body>
+
+  <main class="spa-app" id="spaApp">
+    <section class="spa-view active" id="view-home">
+      <nav class="pagination-dots" aria-label="Navigasi Section Halaman">
+        <button type="button" class="dot-item active" data-index="0" data-label="Beranda Utama" onclick="window.App.goToSection(0)"></button>
+        <button type="button" class="dot-item" data-index="1" data-label="Kandidat Paslon" onclick="window.App.goToSection(1)"></button>
+        <button type="button" class="dot-item" data-index="2" data-label="Galeri" onclick="window.App.goToSection(2)"></button>
+        <button type="button" class="dot-item" data-index="3" data-label="Quick Count & Bilik" onclick="window.App.goToSection(3)"></button>
+      </nav>
+
+      <div class="snap-container" id="snapContainer">
+
+        <header class="snap-section section-hero" id="sec-0">
+          <div class="crystal-overlay" aria-hidden="true">
+            <span class="crystal-asset crystal-shape hero-crystal-1"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-2"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-3"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-4"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-5"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-6"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-7"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-8"></span>
+            <span class="crystal-asset crystal-shape hero-crystal-9"></span>
+          </div>
+
+          <nav class="section-nav" id="homeBrandNav">
+            <img 
+              src="assets/images/e-voting.png" 
+              alt="Logo E-Voting" 
+              class="brand-logo logo-evoting"
+              title="Kembali ke Beranda Utama"
+              onclick="window.App.goToSection(0)"
+            >
+            <img 
+              src="assets/images/sman1-pontianak.png" 
+              alt="Logo SMAN 1 Pontianak" 
+              class="brand-logo logo-sman"
+              title="Kembali ke Beranda Utama"
+              onclick="window.App.goToSection(0)"
+            >
+          </nav>
+
+          <div class="hero-content">
+            <h1 class="title-pemilihan"><span class="script-initial">P</span>EMILIHAN</h1>
+            <h2 class="title-sub"><span class="highlight-gold">KETUA</span> & <span class="highlight-gold">WAKIL</span> KETUA</h2>
+            <h2 class="title-osis">OSIS</h2>
+          </div>
+        </header>
+
+        <section class="snap-section section-paslon" id="sec-1">
+          <div class="crystal-overlay" aria-hidden="true">
+            <span class="crystal-asset crystal-shape paslon-crystal-1"></span>
+            <span class="crystal-asset crystal-shape paslon-crystal-2"></span>
+            <span class="crystal-asset crystal-shape paslon-crystal-3"></span>
+            <span class="crystal-asset crystal-shape paslon-crystal-4"></span>
+            <span class="crystal-asset crystal-shape paslon-crystal-5"></span>
+            <span class="crystal-asset crystal-shape paslon-crystal-6"></span>
+          </div>
+
+          <div class="paslon-section-header">
+            <div class="btn-subjudul-visi">
+              <span class="subjudul-text">VISI & MISI KANDIDAT PASLON</span>
+            </div>
+          </div>
+
+          <div class="paslon-stage" id="paslonStage">
+            <div class="candidates-grid" id="homeCandidatesGrid">
+              <article 
+                class="candidate-card fade-in-card" 
+                data-index="0"
+                data-label="PASLON 1"
+                data-names="Ksatria Arya & Amanda Putri"
+                data-slogan="Kreatif, Kolaboratif, dan Berintegritas Nyata"
+                data-video="pD5AaON3dBE"
+                data-visi="Menjadikan OSIS SMAN 1 Pontianak sebagai wadah inovasi digital dan kepemimpinan berakhlak mulia."
+                data-misi="Optimalisasi kegiatan ekstrakurikuler; Digitalisasi sistem informasi siswa; Penguatan kepedulian lingkungan sekolah"
+                onclick="window.App.selectHomeCandidate(0)"
+              >
+                <div class="photo-frame">
+                  <img 
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" 
+                    alt="PASLON 1" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <div>
+                  <h3 class="card-label">PASLON 1</h3>
+                  <p class="card-names">Ksatria Arya & Amanda Putri</p>
+                  <p class="card-slogan">"Kreatif, Kolaboratif, dan Berintegritas Nyata"</p>
+                  <div class="card-btn-visi">
+                    <span>Visi & Misi</span>
+                  </div>
+                </div>
+              </article>
+
+              <article 
+                class="candidate-card fade-in-card" 
+                data-index="1"
+                data-label="PASLON 2"
+                data-names="Rafi Pratama & Naila Zahra"
+                data-slogan="Solutif, Progresif, Menuju Prestasi Gemilang"
+                data-video="XLirKHUzDy8"
+                data-visi="Mewujudkan siswa-siswi SMAN 1 Pontianak yang unggul dalam akademik, seni, dan solidaritas sosial."
+                data-misi="Mengadakan forum diskusi berkala; Meningkatkan prestasi olimpiade; Memajukan sarana prasarana minat bakat"
+                onclick="window.App.selectHomeCandidate(1)"
+              >
+                <div class="photo-frame">
+                  <img 
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" 
+                    alt="PASLON 2" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <div>
+                  <h3 class="card-label">PASLON 2</h3>
+                  <p class="card-names">Rafi Pratama & Naila Zahra</p>
+                  <p class="card-slogan">"Solutif, Progresif, Menuju Prestasi Gemilang"</p>
+                  <div class="card-btn-visi">
+                    <span>Visi & Misi</span>
+                  </div>
+                </div>
+              </article>
+
+              <article 
+                class="candidate-card fade-in-card" 
+                data-index="2"
+                data-label="PASLON 3"
+                data-names="Fajar Ilham & Keysha Anindya"
+                data-slogan="Bersatu dalam Semangat, Maju dengan Aksi Nyata"
+                data-video="hb58ZUUI19o"
+                data-visi="Menumbuhkan budaya kolaboratif yang inklusif dan responsif terhadap aspirasi seluruh warga sekolah."
+                data-misi="Program keterbukaan saran siswa; Pekan olahraga dan seni tahunan yang semarak; Mentoring akademik dan organisasi adik kelas"
+                onclick="window.App.selectHomeCandidate(2)"
+              >
+                <div class="photo-frame">
+                  <img 
+                    src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80" 
+                    alt="PASLON 3" 
+                    loading="lazy" 
+                    decoding="async"
+                  >
+                </div>
+                <div>
+                  <h3 class="card-label">PASLON 3</h3>
+                  <p class="card-names">Fajar Ilham & Keysha Anindya</p>
+                  <p class="card-slogan">"Bersatu dalam Semangat, Maju dengan Aksi Nyata"</p>
+                  <div class="card-btn-visi">
+                    <span>Visi & Misi</span>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="inline-detail-container" id="inlineDetailContainer" style="display: none;" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="snap-section section-galeri gp-gallery" id="sec-2" aria-label="Galeri foto">
+          <div class="gp-gallery__viewport" id="gpGalleryViewport">
+            <h2 class="galeri-main-heading gp-gallery__heading">GALERI</h2>
+
+            <div class="gp-gallery__stage" id="gpGalleryStage">
+              <article class="gp-card" data-title="Debat Kandidat OSIS" data-desc="Sesi pemaparan gagasan dan tanya jawab terbuka antar pasangan calon Ketua & Wakil Ketua OSIS.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Debat Kandidat OSIS" loading="eager" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Debat Kandidat OSIS</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Deklarasi Damai Paslon" data-desc="Komitmen bersama seluruh kandidat untuk mewujudkan pemilihan yang kondusif dan sportif.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Deklarasi Damai Paslon" loading="eager" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Deklarasi Damai Paslon</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Orasi Terbuka Paslon" data-desc="Penyampaian visi dan misi di hadapan seluruh warga sekolah di lapangan utama SMAN 1 Pontianak.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Orasi Terbuka Paslon" loading="eager" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Orasi Terbuka Paslon</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Musyawarah Perwakilan Kelas" data-desc="Koordinasi MPK dan Komisi Pemilihan OSIS dalam menyusun tata tertib pemilihan.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80" alt="Musyawarah Perwakilan Kelas" loading="eager" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Musyawarah Perwakilan Kelas</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Sosialisasi Bilik Suara" data-desc="Edukasi tata cara pemilihan digital kepada perwakilan kelas SMAN 1 Pontianak.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Sosialisasi Bilik Suara" loading="lazy" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Sosialisasi Bilik Suara</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Penghitungan Suara Live" data-desc="Pemantauan hasil Quick Count secara real-time dan transparan pasca pemungutan suara.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Penghitungan Suara Live" loading="lazy" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Penghitungan Suara Live</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Tim Teknis Ganesha IT" data-desc="Persiapan infrastruktur jaringan dan sistem e-voting SMAN 1 Pontianak.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Tim Teknis Ganesha IT" loading="lazy" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Tim Teknis Ganesha IT</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Pesta Demokrasi SMANSA" data-desc="Momen kebersamaan seluruh angkatan dalam mendukung pemimpin muda berintegritas.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Pesta Demokrasi SMANSA" loading="lazy" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Pesta Demokrasi SMANSA</span></div>
+                </div>
+              </article>
+
+              <article class="gp-card" data-title="Simulasi E-Voting" data-desc="Uji coba sistem pemungutan suara elektronik berbasis web bersama Komisi Pemilihan OSIS.">
+                <div class="gp-card__frame">
+                  <div class="gp-card__zoom">
+                    <img class="gp-card__img" src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Simulasi E-Voting" loading="lazy" decoding="async" draggable="false">
+                  </div>
+                  <div class="gp-card__title"><span>Simulasi E-Voting</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="gp-gallery__scroll-indicator" id="gpGalleryIndicator" aria-hidden="true">
+              <div class="gp-gallery__scroll-line"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="snap-section section-qc" id="sec-3">
+          <div class="qc-stage">
+            <h2 class="qc-main-heading">QUICK COUNT</h2>
+
+            <div class="qc-donut-layout">
+              <div class="donut-chart-container">
+                <svg class="donut-svg" viewBox="0 0 560 400" id="donutSvgChart">
+                </svg>
+
+                <button type="button" class="donut-center-logo-ring">
+                  <span class="donut-center-white-disc">
+                    <img 
+                      src="assets/images/e-voting.png" 
+                      alt="Logo E-Voting" 
+                      class="donut-center-evoting-img"
+                    >
+                  </span>
+
+              </div>
+            </div>
+
+            <button type="button" class="btn-bilik-suara" onclick="window.App.onBilikButtonClick()">
+              <span>MASUK BILIK SUARA</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+            
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <div class="modal-overlay" id="modalGaleriPreview" role="dialog" aria-modal="true" onclick="if(event.target === this) window.App.closeGaleriPreviewModal()">
+      <div class="modal-card modal-galeri-card">
+        <button type="button" class="modal-close-btn" aria-label="Tutup" onclick="window.App.closeGaleriPreviewModal()">×</button>
+        <div class="galeri-preview-frame">
+          <img id="galeriPreviewImg" src="" alt="Preview Dokumentasi Galeri">
+        </div>
+        <div class="galeri-preview-meta">
+          <h3 class="galeri-preview-title" id="galeriPreviewTitle">Judul Dokumentasi</h3>
+          <p class="galeri-preview-desc" id="galeriPreviewDesc"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+  </main>
+
+  <script src="js/quickcount.js"></script>
+  <script src="js/photo-gallery.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
